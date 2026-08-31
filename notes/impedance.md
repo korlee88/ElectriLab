@@ -144,7 +144,7 @@ Z_C = 1 / (jωC) = -j / (ωC) = -jX_C     (위상 -90°)
 - ESR / ESL (등가직렬저항/인덕턴스)와 자기공진주파수(SRF)
 - 임피던스 매칭 (Impedance Matching)
 - 보드 선도 (Bode Plot)
-- RC/RL/RLC 과도응답, 시상수(τ)
+- RC/RL/RLC 과도응답, 시상수(τ) → [RLC 회로 노트](rlc-circuit.md)에서 직렬/병렬 공진과 Q값을 더 다룸
 
 ---
 

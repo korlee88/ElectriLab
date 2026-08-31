@@ -9,6 +9,20 @@
 | 주제 | 한줄 요약 | 노트 | 출처 | 추가일 |
 |---|---|---|---|---|
 | 임피던스 (Impedance) | AC 회로에서 전류를 방해하는 정도. 저항(R)과 리액턴스(X)의 복소수 합 `Z = R + jX` | [impedance.md](impedance.md) | [ROHM TechWeb](https://techweb.rohm.co.kr/product/circuit-design/electric-circuit-design/23194/) | 2026-08-31 |
+| RLC 회로 (RLC Circuit) | R·L·C로 구성된 회로. 직렬은 공진 시 임피던스 최소, 병렬은 최대 — 필터의 기본 골격 | [rlc-circuit.md](rlc-circuit.md) | ROHM TechWeb (교류(AC) 기초 시리즈) | 2026-08-31 |
+
+## 🗺️ 학습 로드맵 (ROHM TechWeb 「교류(AC) 기초」 시리즈)
+
+사용자가 캡처해 준 사이트 사이드바 기준으로 확인된 시리즈 목록. 접속이 막혀 있어 직접 못 본 목차라, 실제 순서/제목은 사용자가 캡처를 보내줄 때마다 갱신함.
+
+- [ ] 교류 회로란? : 동작 원리와 기본적 요소 *(아직 노트 없음)*
+- [ ] 리액턴스란? 「전기 회로의 흐름을 방해하는 저항력」 *(impedance.md 3장에 일부 포함됨)*
+- [x] 임피던스란? 저항 및 리액턴스와의 차이점 → [impedance.md](impedance.md)
+- [ ] 공진 회로 : 공진 주파수의 계산 방법, Q값 산출 방법 *(impedance.md/rlc-circuit.md에 일부 포함됨, 별도 노트는 아직)*
+- [x] RLC 회로란? 직렬・병렬 배치의 특징 → [rlc-circuit.md](rlc-circuit.md)
+- [ ] 역률이란? : 계산과 효율 개선
+- [ ] PFC (역률 개선)란? – 원리와 회로 : 싱글 / 인터리브, BCM / CCM
+- [ ] 임계 모드 (BCM) PFC : 다이오드에 의한 효율 향상 예
 
 ## 새 자료 추가하는 방법
 
