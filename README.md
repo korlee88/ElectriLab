@@ -12,8 +12,9 @@
 3. [Curriculum & Topics (학습 내용)](#-curriculum--topics)
 4. [Getting Started (시작하기)](#-getting-started)
 5. [Simulations & Tools (실습 및 시뮬레이션 Tool)](#-simulations--tools)
-6. [Contributing (기여 방법)](#-contributing)
-7. [License (라이선스)](#-license)
+6. [Study Notes (학습 노트)](#-study-notes)
+7. [Contributing (기여 방법)](#-contributing)
+8. [License (라이선스)](#-license)
 
 ---
 
@@ -39,7 +40,7 @@
 ### Module 2: Passive Components & AC Basics (교류 및 수동 소자)
 * Capacitors & Inductors (커패시터와 인덕터의 특성)
 * RC / RL / RLC Transient Response (시상수 및 과도 응답)
-* AC Signals & Impedance (교류 신호와 임피던스)
+* [AC Signals & Impedance (교류 신호와 임피던스)](notes/impedance.md)
 
 ### Module 3: Active Components & Semiconductor Basics (능동 소자)
 * Diodes & Rectifier Circuits (다이오드 및 정류 회로)
@@ -57,3 +58,11 @@
 # Repository Clone
 git clone [https://github.com/username/circuit-craft.git](https://github.com/username/circuit-craft.git)
 cd circuit-craft
+```
+
+---
+
+## 📝 Study Notes
+공부하다가 찾은 자료나 궁금했던 내용을 주제별로 정리해두는 [`notes/`](notes/) 폴더. 나중에 까먹으면 다시 찾아보거나 Claude에게 물어봐서 복습하는 용도.
+
+- 📂 [전체 노트 목록 보기](notes/README.md)
